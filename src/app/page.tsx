@@ -137,7 +137,7 @@ export default function LandingPage() {
       faqs={[
         { id: "q1", title: "How fast can I get a job?", content: "Typically 24 to 48 hours once vetted." },
         { id: "q2", title: "What equipment do carriers have?", content: "We prioritize new, late-model fleets." },
-        { id: "q3", title: "Do I have to pay to use this service?", content: "No, our service is free for drivers." },
+        { id: "q3", title: "Do I have to pay to use this service?", content: "No, our career placement services are 100% free for drivers" },
       ]}
       sideTitle="Questions?"
       sideDescription="Get answers about our recruitment process."
