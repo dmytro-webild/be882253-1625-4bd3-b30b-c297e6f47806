@@ -77,7 +77,7 @@ export default function LandingPage() {
         { id: "f1", title: "Fast Placement", content: "Get placed in your next role within 12–24 hours." },
         { id: "f2", title: "Trusted Network", content: "We only work with carriers we've vetted for safety and pay." },
         { id: "f3", title: "Reliable Fleet Equipment", content: "We prioritize roles with modern, reliable, and safe fleets." },
-        { id: "f4", title: "Requirements", content: "You must have a clean MVR, at least 1 year of recent OTR experience, and all current CDL certifications." },
+        { id: "f4", title: "Requirements", content: "You must meet the following: • Clean MVR • 1 Year OTR experience • All current CDL certifications." },
       ]}
       buttons={[{ text: "Review Requirements", href: "#faq" }]
       }
