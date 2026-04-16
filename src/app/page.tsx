@@ -47,7 +47,7 @@ export default function LandingPage() {
       title="Drive Your Future with Freedom"
       description="Top-paying CDL jobs with trusted carriers — placed in 24–48 hours."
       buttons={[
-        { text: "Get Hired", href: "#contact" },
+        { text: "Apply Now", href: "#contact" },
         { text: "View Opportunities", href: "#features" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/american-elections-vote-right_23-2151841444.jpg"
@@ -79,7 +79,8 @@ export default function LandingPage() {
         { id: "f3", title: "Reliable Fleet Equipment", content: "We prioritize roles with modern, reliable, and safe fleets." },
         { id: "f4", title: "Requirements", content: "You must have a clean MVR, at least 1 year of recent OTR experience, and all current CDL certifications." },
       ]}
-      buttons={[{ text: "Review Requirements", href: "#faq" }]}
+      buttons={[{ text: "Review Requirements", href: "#faq" }]
+      }
       imageSrc="http://img.b2bpic.net/free-photo/speed-indication-womens-hands-steering-wheel-car-night_169016-51750.jpg"
       imageAlt="Fast placement conceptual graphic"
       mediaAnimation="blur-reveal"
