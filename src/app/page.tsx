@@ -76,7 +76,7 @@ export default function LandingPage() {
       accordionItems={[
         { id: "f1", title: "Fast Placement", content: "Get placed in your next role within 24–48 hours." },
         { id: "f2", title: "Trusted Network", content: "We only work with carriers we've vetted for safety and pay." },
-        { id: "f3", title: "New Equipment", content: "We prioritize roles with modern, reliable, and safe fleets." },
+        { id: "f3", title: "Late-Model, Safe Equipment", content: "We prioritize roles with modern, reliable, and safe fleets." },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/speed-indication-womens-hands-steering-wheel-car-night_169016-51750.jpg"
       imageAlt="Fast placement conceptual graphic"
