@@ -47,7 +47,7 @@ export default function LandingPage() {
       title="Drive Your Future with Freedom"
       description="Top-paying CDL jobs with trusted carriers — placed in 24–48 hours."
       buttons={[
-        { text: "Apply Now", href: "#contact" },
+        { text: "Start Your Trucking Career Today", href: "#contact" },
         { text: "Find Jobs", href: "#features" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/american-elections-vote-right_23-2151841444.jpg"
