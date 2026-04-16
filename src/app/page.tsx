@@ -136,6 +136,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         { id: "q1", title: "How fast can I get a job?", content: "Typically 24 to 48 hours once vetted." },
+        { id: "q4", title: "What requirements are needed for fast placement?", content: "You'll need a clean MVR, at least 1 year of recent OTR experience, and all current CDL certifications ready to provide." },
         { id: "q2", title: "What equipment do carriers have?", content: "We prioritize new, late-model fleets." },
         { id: "q3", title: "Do I have to pay to use this service?", content: "No, our career placement services are 100% free for drivers" },
       ]}
