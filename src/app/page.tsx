@@ -150,7 +150,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       background={{ variant: "gradient-bars" }}
       text="Start Driving with Freedom Today."
-      buttons={[{ text: "Apply Now", href: "#" }]}
+      buttons={[{ text: "Submit Your Application", href: "#" }]}
     />
   </div>
 
