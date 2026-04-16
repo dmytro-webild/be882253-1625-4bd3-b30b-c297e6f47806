@@ -142,6 +142,7 @@ export default function LandingPage() {
       ]}
       sideTitle="Questions?"
       sideDescription="Get answers about our recruitment process."
+      buttons={[{ text: "Start Application", href: "#contact" }]}
       faqsAnimation="blur-reveal"
     />
   </div>
