@@ -61,7 +61,7 @@ export default function LandingPage() {
       title="Freedom Recruiting Corp"
       metrics={[
         { icon: ShieldCheck, label: "Integrity", value: "100%" },
-        { icon: Clock, label: "Placement Time", value: "24h" },
+        { icon: Clock, label: "Placement Time", value: "24–48 Hours" },
         { icon: Users, label: "Trusted Partners", value: "50+" },
       ]}
       metricsAnimation="slide-up"
