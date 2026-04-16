@@ -47,8 +47,8 @@ export default function LandingPage() {
       title="Drive Your Future with Freedom"
       description="Top-paying CDL jobs with trusted carriers — placed in 24–48 hours."
       buttons={[
-        { text: "Start Your Trucking Career Today", href: "#contact" },
-        { text: "Find Jobs", href: "#features" },
+        { text: "Get Hired", href: "#contact" },
+        { text: "View Opportunities", href: "#features" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/american-elections-vote-right_23-2151841444.jpg"
       imageAlt="Modern semi-truck on a highway"
@@ -61,7 +61,7 @@ export default function LandingPage() {
       title="Freedom Recruiting Corp"
       metrics={[
         { icon: ShieldCheck, label: "Integrity", value: "100%" },
-        { icon: Clock, label: "Placement Time", value: "24–48 Hours" },
+        { icon: Clock, label: "Fast Placement", value: "12–24 Hours" },
         { icon: Users, label: "Trusted Partners", value: "50+" },
       ]}
       metricsAnimation="slide-up"
@@ -74,10 +74,12 @@ export default function LandingPage() {
       title="Why Choose Freedom?"
       description="We specialize in connecting talented drivers with the most reliable trucking companies in the industry."
       accordionItems={[
-        { id: "f1", title: "Fast Placement", content: "Get placed in your next role within 24–48 hours." },
+        { id: "f1", title: "Fast Placement", content: "Get placed in your next role within 12–24 hours." },
         { id: "f2", title: "Trusted Network", content: "We only work with carriers we've vetted for safety and pay." },
-        { id: "f3", title: "Late-Model, Safe Equipment", content: "We prioritize roles with modern, reliable, and safe fleets." },
+        { id: "f3", title: "Reliable Fleet Equipment", content: "We prioritize roles with modern, reliable, and safe fleets." },
+        { id: "f4", title: "Requirements", content: "You must have a clean MVR, at least 1 year of recent OTR experience, and all current CDL certifications." },
       ]}
+      buttons={[{ text: "Review Requirements", href: "#faq" }]}
       imageSrc="http://img.b2bpic.net/free-photo/speed-indication-womens-hands-steering-wheel-car-night_169016-51750.jpg"
       imageAlt="Fast placement conceptual graphic"
       mediaAnimation="blur-reveal"
@@ -135,7 +137,7 @@ export default function LandingPage() {
       <FaqSplitText
       useInvertedBackground={false}
       faqs={[
-        { id: "q1", title: "How fast can I get a job?", content: "Typically 24 to 48 hours once vetted." },
+        { id: "q1", title: "How fast can I get a job?", content: "Typically 12 to 24 hours once vetted." },
         { id: "q4", title: "What requirements are needed for fast placement?", content: "You'll need a clean MVR, at least 1 year of recent OTR experience, and all current CDL certifications ready to provide." },
         { id: "q2", title: "What equipment do carriers have?", content: "We prioritize new, late-model fleets." },
         { id: "q3", title: "Do I have to pay to use this service?", content: "No, our career placement services are 100% free for drivers" },
@@ -152,7 +154,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       background={{ variant: "gradient-bars" }}
       text="Start Driving with Freedom Today."
-      buttons={[{ text: "Submit Your Application", href: "#" }]}
+      buttons={[{ text: "Contact Our Recruiting Team", href: "#" }]}
     />
   </div>
 
