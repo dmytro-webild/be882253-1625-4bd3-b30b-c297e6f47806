@@ -138,10 +138,10 @@ export default function LandingPage() {
       <FaqSplitText
       useInvertedBackground={false}
       faqs={[
+        { id: "q3", title: "Do I have to pay to use this service?", content: "No, our placement services are 100% free for CDL drivers" },
         { id: "q1", title: "How fast can I get a job?", content: "Typically 12 to 24 hours once vetted." },
         { id: "q4", title: "What requirements are needed for fast placement?", content: "You'll need a clean MVR, at least 1 year of recent OTR experience, and all current CDL certifications ready to provide." },
         { id: "q2", title: "What equipment do carriers have?", content: "We prioritize new, late-model fleets." },
-        { id: "q3", title: "Do I have to pay to use this service?", content: "No, our placement services are 100% free for CDL drivers" },
       ]}
       sideTitle="Questions?"
       sideDescription="Get answers about our recruitment process."
