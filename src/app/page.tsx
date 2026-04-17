@@ -45,7 +45,7 @@ export default function LandingPage() {
       <HeroBillboardScroll
       background={{ variant: "plain" }}
       title="Drive Your Future with Freedom"
-      description="Top-paying CDL jobs with trusted carriers — placed in 24–48 hours."
+      description="Earn more on every mile with top-paying CDL jobs matched to your experience in 24–48 hours."
       buttons={[
         { text: "Apply Now", href: "#contact" },
         { text: "View Opportunities", href: "#features" },
