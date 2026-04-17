@@ -48,7 +48,7 @@ export default function LandingPage() {
       description="Earn more on every mile with top-paying CDL jobs matched to your experience in 24–48 hours."
       buttons={[
         { text: "Apply Now", href: "#contact" },
-        { text: "View Opportunities", href: "#features" },
+        { text: "Explore Top CDL Jobs", href: "#features" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/american-elections-vote-right_23-2151841444.jpg"
       imageAlt="Modern semi-truck on a highway"
