@@ -44,7 +44,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardScroll
       background={{ variant: "plain" }}
-      title="Drive Your Future with Freedom"
+      title="Maximize Your CDL Earning Potential"
       description="Earn more on every mile with top-paying CDL jobs matched to your experience in 24–48 hours."
       buttons={[
         { text: "Apply Now", href: "#contact" },
