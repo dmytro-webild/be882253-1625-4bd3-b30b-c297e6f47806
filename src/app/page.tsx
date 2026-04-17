@@ -71,7 +71,7 @@ export default function LandingPage() {
   <div id="features" data-section="features">
       <FeatureCardTwentyOne
       useInvertedBackground={false}
-      title="Why Choose Freedom?"
+      title="Your Fast-Track to High-Paying CDL Roles"
       description="We specialize in connecting talented drivers with the most reliable trucking companies in the industry."
       accordionItems={[
         { id: "f1", title: "Fast Placement", content: "Get placed in your next role within 12–24 hours." },
