@@ -10,9 +10,8 @@ import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import HeroBillboardScroll from '@/components/sections/hero/HeroBillboardScroll';
 import MetricCardOne from '@/components/sections/metrics/MetricCardOne';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
-import ProductCardOne from '@/components/sections/product/ProductCardOne';
 import TestimonialCardTwo from '@/components/sections/testimonial/TestimonialCardTwo';
-import { Award, Clock, DollarSign, Heart, ShieldCheck, Users } from "lucide-react";
+import { Award, Clock, Heart, ShieldCheck, Users } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -34,7 +33,6 @@ export default function LandingPage() {
       navItems={[
         { name: "Home", id: "hero" },
         { name: "About", id: "about" },
-        { name: "Drivers", id: "drivers" },
         { name: "Contact", id: "contact" },
       ]}
       brandName="Freedom Recruiting"
@@ -79,27 +77,10 @@ export default function LandingPage() {
         { id: "f3", title: "Reliable Fleet Equipment", content: "We prioritize roles with modern, reliable, and safe fleets." },
         { id: "f4", title: "Requirements", content: "You must meet the following: • Clean MVR • 1 Year OTR experience • All current CDL certifications." },
       ]}
-      buttons={[{ text: "Review Requirements", href: "#faq" }]
-      }
+      buttons={[{ text: "Review Requirements", href: "#faq" }]}
       imageSrc="http://img.b2bpic.net/free-photo/speed-indication-womens-hands-steering-wheel-car-night_169016-51750.jpg"
       imageAlt="Fast placement conceptual graphic"
       mediaAnimation="blur-reveal"
-    />
-  </div>
-
-  <div id="drivers" data-section="drivers">
-      <ProductCardOne
-      animationType="slide-up"
-      textboxLayout="split"
-      gridVariant="three-columns-all-equal-width"
-      useInvertedBackground={true}
-      products={[
-        { id: "p1", name: "Job Matching", price: "Custom", imageSrc: "http://img.b2bpic.net/free-photo/two-people-working-warehouse_329181-12820.jpg" },
-        { id: "p2", name: "Salary Negotiation", price: "Expert", imageSrc: "http://img.b2bpic.net/free-photo/businessman-using-laptop-while-sitting-table-office_23-2148753232.jpg" },
-        { id: "p3", name: "Ongoing Support", price: "24/7", imageSrc: "http://img.b2bpic.net/free-photo/showroom-dealer-signing-forms-customers-after-finishing-deal-close-up_482257-110868.jpg" },
-      ]}
-      title="Services for Drivers"
-      description="Our personalized approach ensures your goals are met every mile of the way."
     />
   </div>
 
