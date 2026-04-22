@@ -50,6 +50,7 @@ export default function LandingPage() {
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/american-truck-highway-scenic_23-2151841444.jpg"
       imageAlt="Modern semi-truck on a highway"
+      imageClassName="object-cover object-center w-full h-full"
     />
   </div>
 
