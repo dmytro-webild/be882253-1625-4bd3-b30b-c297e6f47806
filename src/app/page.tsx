@@ -11,7 +11,7 @@ import HeroBillboardScroll from '@/components/sections/hero/HeroBillboardScroll'
 import MetricCardOne from '@/components/sections/metrics/MetricCardOne';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import TestimonialCardTwo from '@/components/sections/testimonial/TestimonialCardTwo';
-import { Award, Clock, Heart, ShieldCheck, Users } from "lucide-react";
+import { Award, Clock, Heart, ShieldCheck, Users, DollarSign } from "lucide-react";
 
 export default function LandingPage() {
   return (
