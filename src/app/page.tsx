@@ -48,7 +48,7 @@ export default function LandingPage() {
         { text: "Apply Now", href: "#contact" },
         { text: "Explore Top CDL Jobs", href: "#features" },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/american-truck-highway-scenic_23-2151841444.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CSQslHRRoSUwmXgOUGmWpQ3wmV/uploaded-1776894416652-pbr5o53k.jpg"
       imageAlt="Modern semi-truck on a highway"
       imageClassName="object-cover object-center w-full h-full"
     />
