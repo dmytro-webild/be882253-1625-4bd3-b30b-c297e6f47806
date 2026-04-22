@@ -95,7 +95,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       products={[
         { id: "p1", name: "Job Matching", price: "Custom", imageSrc: "http://img.b2bpic.net/free-photo/two-people-working-warehouse_329181-12820.jpg" },
-        { id: "p2", name: "Salary Negotiation", price: "Expert", imageSrc: "http://img.b2bpic.net/free-photo/two-guys-talking-about-work-work-garage-near-truck-transfer-documents-with-goods_1157-46506.jpg" },
+        { id: "p2", name: "Salary Negotiation", price: "Expert", imageSrc: "http://img.b2bpic.net/free-photo/businessman-using-laptop-while-sitting-table-office_23-2148753232.jpg" },
         { id: "p3", name: "Ongoing Support", price: "24/7", imageSrc: "http://img.b2bpic.net/free-photo/showroom-dealer-signing-forms-customers-after-finishing-deal-close-up_482257-110868.jpg" },
       ]}
       title="Services for Drivers"
