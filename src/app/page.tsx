@@ -47,7 +47,7 @@ export default function LandingPage() {
       buttons={[
         { text: "Apply Now", href: "#contact" },
       ]}
-      buttonClassName="text-lg px-8 py-4"
+      buttonClassName="text-2xl px-12 py-6"
       imageSrc="http://img.b2bpic.net/free-photo/american-truck-highway-scenic_23-2151841444.jpg"
       imageAlt="Modern semi-truck on a highway"
       imageClassName="object-cover object-center w-full h-full"
