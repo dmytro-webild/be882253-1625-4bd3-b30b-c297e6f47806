@@ -107,9 +107,9 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={true}
       testimonials={[
-        { id: "t1", name: "Marcus W.", role: "CDL Driver", testimonial: "Found a great company that truly values my experience. The process was smooth and fast.", imageSrc: "https://images.unsplash.com/photo-1596464716127-f2a89997de5c?q=80&w=600&auto=format&fit=crop" },
-        { id: "t2", name: "Elena V.", role: "CDL Driver", testimonial: "As a Hispanic driver, finding a carrier that respects my safety and time was my priority. Freedom delivered.", imageSrc: "https://images.unsplash.com/photo-1596464716127-f2a89997de5c?q=80&w=600&auto=format&fit=crop" },
-        { id: "t3", name: "David L.", role: "CDL Driver", testimonial: "Top-tier pay and excellent communication. They kept their promise throughout the hiring phase.", imageSrc: "https://images.unsplash.com/photo-1596464716127-f2a89997de5c?q=80&w=600&auto=format&fit=crop" },
+        { id: "t1", name: "Marcus W.", role: "CDL Driver", testimonial: "Found a great company that truly values my experience. The process was smooth and fast.", imageSrc: "https://images.unsplash.com/photo-1596464716127-f2a89997de5c?q=80&w=600&auto=format&fit=crop&_wi=1" },
+        { id: "t2", name: "Elena V.", role: "CDL Driver", testimonial: "As a Hispanic driver, finding a carrier that respects my safety and time was my priority. Freedom delivered.", imageSrc: "https://images.unsplash.com/photo-1596464716127-f2a89997de5c?q=80&w=600&auto=format&fit=crop&_wi=2" },
+        { id: "t3", name: "David L.", role: "CDL Driver", testimonial: "Top-tier pay and excellent communication. They kept their promise throughout the hiring phase.", imageSrc: "https://images.unsplash.com/photo-1596464716127-f2a89997de5c?q=80&w=600&auto=format&fit=crop&_wi=3" },
       ]}
       title="Hear from Our Drivers"
       description="Read real stories from professional CDL drivers we've helped secure high-paying, reliable roles."
