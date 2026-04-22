@@ -50,7 +50,7 @@ export default function LandingPage() {
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CSQslHRRoSUwmXgOUGmWpQ3wmV/uploaded-1776894416652-pbr5o53k.jpg"
       imageAlt="Modern semi-truck on a highway"
-      imageClassName="object-cover object-center w-full h-full max-h-[600px]"
+      imageClassName="object-cover object-center w-full h-full"
     />
   </div>
 
