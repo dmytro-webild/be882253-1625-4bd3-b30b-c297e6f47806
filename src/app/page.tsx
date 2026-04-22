@@ -48,7 +48,7 @@ export default function LandingPage() {
         { text: "Apply Now", href: "#contact" },
         { text: "Explore Top CDL Jobs", href: "#features" },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/american-elections-vote-right_23-2151841444.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/american-truck-highway-scenic_23-2151841444.jpg"
       imageAlt="Modern semi-truck on a highway"
     />
   </div>
